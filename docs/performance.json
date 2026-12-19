@@ -1,0 +1,38 @@
+{
+  "chrome": "159.0.8154.108",
+  "drags": [
+    {
+      "zoom": "50%",
+      "drags": 20,
+      "moveSamples": 60,
+      "inputToFrameP95ms": 0.5,
+      "releaseToFrameP95ms": 13.6,
+      "frames": 100,
+      "intervalsOver25ms": 0
+    },
+    {
+      "zoom": "100%",
+      "drags": 20,
+      "moveSamples": 60,
+      "inputToFrameP95ms": 0.5,
+      "releaseToFrameP95ms": 13.9,
+      "frames": 96,
+      "intervalsOver25ms": 0
+    },
+    {
+      "zoom": "200%",
+      "drags": 20,
+      "moveSamples": 60,
+      "inputToFrameP95ms": 0.5,
+      "releaseToFrameP95ms": 13.8,
+      "frames": 100,
+      "intervalsOver25ms": 0
+    }
+  ],
+  "stress": {
+    "components": 50,
+    "wires": 75,
+    "fps": 60,
+    "intervalsOver25ms": 0
+  }
+}

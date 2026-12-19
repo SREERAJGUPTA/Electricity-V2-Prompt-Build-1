@@ -1,0 +1,5 @@
+const name="studio-1797689635294",files=["./","./index.html","./mark.svg","./assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2","./assets/index-Bx-HpmSe.js","./assets/index-DY40PECU.css","./assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2","./kit/battery.webp","./kit/black.webp","./kit/coil.webp","./kit/dial.webp","./kit/fuse.webp","./kit/ivory.webp","./kit/lamp.webp","./kit/meter.webp","./kit/red.webp","./kit/resistor.webp","./kit/switch.webp","./licenses/dm-sans.txt","./licenses/lucide.txt","./licenses/source-serif-4.txt"]
+self.oninstall=e=>e.waitUntil(caches.open(name).then(c=>c.addAll(files)))
+self.onmessage=e=>{if(e.data==='activate')self.skipWaiting()}
+self.onactivate=e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('studio-')&&k!==name)await caches.delete(k);await clients.claim()})())
+self.onfetch=e=>{if(e.request.method==='GET')e.respondWith(caches.open(name).then(async c=>(await c.match(e.request,{ignoreSearch:true}))||fetch(e.request)))}

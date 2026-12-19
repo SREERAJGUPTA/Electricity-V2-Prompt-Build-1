@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f8f5ef" />
+    <title>Electricity Studio · DC Lab</title>
+    <link rel="icon" href="./mark.svg" />
+    <script type="module" crossorigin src="./assets/index-Bx-HpmSe.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DY40PECU.css">
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img src="./mark.svg" width="40" height="40" alt="" />Electricity Studio
+      </div>
+      <nav id="depth"></nav>
+      <div id="menu"></div>
+    </header>
+    <main>
+      <aside id="tray"></aside>
+      <section id="stage" aria-label="Circuit workbench">
+        <div id="toolbar"></div>
+        <div id="question"></div>
+        <div id="area">
+          <svg
+            id="board"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-label="Circuit editor"
+            tabindex="0"
+          >
+            <defs></defs>
+            <g id="world"></g>
+          </svg>
+          <div id="feedback" role="status"></div>
+          <div id="preview"></div>
+        </div>
+        <div id="bottom"></div>
+      </section>
+      <aside id="panel" hidden></aside>
+    </main>
+    <dialog id="modal"></dialog>
+    <input hidden type="file" accept=".json" id="file" />
+    <div id="sr" class="sr" aria-live="polite"></div>
+  </body>
+</html>

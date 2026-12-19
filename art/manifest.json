@@ -1,0 +1,119 @@
+{
+  "generator": "Built-in ImageGen",
+  "prompt": "Use case: product-mockup. Asset type: single transparent sprite atlas for an exquisite realistic museum electrical laboratory kit, square 2048 by 2048. Exactly 3 columns x 3 rows of equally sized square cells without borders, one isolated object centered in each equal space with a safe clear margin on every side, all entirely separate. Straight orthographic product views like premium Apple product photography, tactile photorealistic antique physics apparatus, coordinated warm porcelain ivory, brushed satin brass, deep ink navy, glowing copper metal highlights. Strong dimensional depth, soft daylight upper left, realistic internal occlusion and highlights, transparent background, no cast shadows. No text, no numbers, no symbols, no wires between parts, no cords, no glow, no logos. \nTop left: horizontal navy enamel single chunky cylindrical battery with a wide shiny copper colored band on the LEFT third, small metallic positive nub on left, flat metal cap on right. Side view.\nTop center: upright pear-shaped clear glass incandescent bulb with visible delicate tungsten filament, unlit, mounted on golden brass socket on a low wide round ivory ceramic base. Seen from slightly above front. \nTop right: horizontal rounded rectangular polished ivory porcelain knife switch base viewed from directly overhead with two small brass terminal saddles at far left and far right, blank empty center, NO blade.\nMiddle left: horizontal ivory ceramic cylindrical axial resistor with narrow stripes of brown, charcoal, dark red and gold, with short straight metal leads, side view.\nMiddle center: a small horizontal solenoid of many lustrous copper wire windings on an ivory spool, side view.\nMiddle right: vertical ivory handheld multimeter housing with bevels, seen from straight overhead, inset blank pale sage grey LCD across the top quarter, plain empty cream panel below, NO knobs, buttons, markings or ports. \nBottom left: horizontal slender red multimeter probe handle with guard, metal pointed needle tip pointing LEFT, no cable.\nBottom center: horizontal slender charcoal black multimeter probe handle with guard, metal pointed needle tip pointing LEFT, no cable.\nBottom right: a transparent cylindrical glass cartridge fuse with silver end caps, thin fuse wire, horizontal, side view.\nPrecisely on grid. Beautiful, dimensional, highly detailed.\n",
+  "kit": {
+    "battery": {
+      "width": 370,
+      "height": 194,
+      "anchors": [
+        0,
+        0.5,
+        1,
+        0.5
+      ],
+      "purpose": "battery • unpowered apparatus artwork"
+    },
+    "lamp": {
+      "width": 301,
+      "height": 387,
+      "anchors": [
+        0.14,
+        0.76,
+        0.86,
+        0.76
+      ],
+      "purpose": "lamp • unpowered apparatus artwork"
+    },
+    "switch": {
+      "width": 393,
+      "height": 188,
+      "anchors": [
+        0.15,
+        0.5,
+        0.85,
+        0.5
+      ],
+      "purpose": "switch • unpowered apparatus artwork"
+    },
+    "resistor": {
+      "width": 384,
+      "height": 117,
+      "anchors": [
+        0,
+        0.5,
+        1,
+        0.5
+      ],
+      "purpose": "resistor • unpowered apparatus artwork"
+    },
+    "coil": {
+      "width": 317,
+      "height": 224,
+      "anchors": [
+        0,
+        0.5,
+        1,
+        0.5
+      ],
+      "purpose": "coil • unpowered apparatus artwork"
+    },
+    "meter": {
+      "width": 278,
+      "height": 407,
+      "anchors": [
+        0.21,
+        0.89,
+        0.5,
+        0.89,
+        0.79,
+        0.89
+      ],
+      "purpose": "meter • unpowered apparatus artwork"
+    },
+    "red": {
+      "width": 385,
+      "height": 109,
+      "anchors": [
+        0,
+        0.5
+      ],
+      "purpose": "red • unpowered apparatus artwork"
+    },
+    "black": {
+      "width": 387,
+      "height": 111,
+      "anchors": [
+        0,
+        0.5
+      ],
+      "purpose": "black • unpowered apparatus artwork"
+    },
+    "fuse": {
+      "width": 382,
+      "height": 120,
+      "anchors": [
+        0,
+        0.5,
+        1,
+        0.5
+      ],
+      "purpose": "fuse • unpowered apparatus artwork"
+    },
+    "dial": {
+      "width": 320,
+      "height": 320,
+      "anchors": [
+        0.5,
+        0.5
+      ],
+      "purpose": "Selector • Blender / scripts/dial.py"
+    },
+    "ivory": {
+      "width": 1672,
+      "height": 941,
+      "anchors": [],
+      "purpose": "Bench background",
+      "prompt": "Use case: photorealistic-natural. One full-bleed 16:9 landscape background texture for a premium scientific museum worktable. Orthographic view of a completely EMPTY, very pale warm ivory matte laboratory desktop, soft diffused window light from top left, very fine subtle tactile linen paper grain. Quiet neutral near-white ivory (#f8f5ef). Only faint feathered soft diagonal daylight shadow in the very far upper right corner and near the far lower left edge, rest is uniform pale ivory surface. Understated high-end studio photography. No objects of any kind, no grid, no lines or borders, no decorations, no writing, no logos, no tools, no horizon, no wood or marble pattern, no dark regions."
+    }
+  }
+}

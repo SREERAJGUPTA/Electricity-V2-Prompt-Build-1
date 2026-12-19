@@ -1,0 +1,11 @@
+Use case: product-mockup. Asset type: single transparent sprite atlas for an exquisite realistic museum electrical laboratory kit, square 2048 by 2048. Exactly 3 columns x 3 rows of equally sized square cells without borders, one isolated object centered in each equal space with a safe clear margin on every side, all entirely separate. Straight orthographic product views like premium Apple product photography, tactile photorealistic antique physics apparatus, coordinated warm porcelain ivory, brushed satin brass, deep ink navy, glowing copper metal highlights. Strong dimensional depth, soft daylight upper left, realistic internal occlusion and highlights, transparent background, no cast shadows. No text, no numbers, no symbols, no wires between parts, no cords, no glow, no logos. 
+Top left: horizontal navy enamel single chunky cylindrical battery with a wide shiny copper colored band on the LEFT third, small metallic positive nub on left, flat metal cap on right. Side view.
+Top center: upright pear-shaped clear glass incandescent bulb with visible delicate tungsten filament, unlit, mounted on golden brass socket on a low wide round ivory ceramic base. Seen from slightly above front. 
+Top right: horizontal rounded rectangular polished ivory porcelain knife switch base viewed from directly overhead with two small brass terminal saddles at far left and far right, blank empty center, NO blade.
+Middle left: horizontal ivory ceramic cylindrical axial resistor with narrow stripes of brown, charcoal, dark red and gold, with short straight metal leads, side view.
+Middle center: a small horizontal solenoid of many lustrous copper wire windings on an ivory spool, side view.
+Middle right: vertical ivory handheld multimeter housing with bevels, seen from straight overhead, inset blank pale sage grey LCD across the top quarter, plain empty cream panel below, NO knobs, buttons, markings or ports. 
+Bottom left: horizontal slender red multimeter probe handle with guard, metal pointed needle tip pointing LEFT, no cable.
+Bottom center: horizontal slender charcoal black multimeter probe handle with guard, metal pointed needle tip pointing LEFT, no cable.
+Bottom right: a transparent cylindrical glass cartridge fuse with silver end caps, thin fuse wire, horizontal, side view.
+Precisely on grid. Beautiful, dimensional, highly detailed.

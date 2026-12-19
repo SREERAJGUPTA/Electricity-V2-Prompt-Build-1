@@ -1,0 +1,12 @@
+159.0.8154.108
+Screens at three sizes
+Dragged both probes, 3 V to 0 V, schematic, undo and redo
+Series insertion and rejoin
+Blank bench, keyboard and drag wiring, JSON export/import, invalid import rejection
+Dial positions, range overflow, HOLD, live extrema, sockets, ideal fault recovery
+Offline reload under nested project path
+Ten display flips left paused JSON unchanged, actual reversal changed 3 A to −3 A
+PNG generated
+Real 12 A fault trips, blocks unsafe replacement and allows isolated repair
+Heater measurement CSV and graph
+20 drags and Escape check per zoom level

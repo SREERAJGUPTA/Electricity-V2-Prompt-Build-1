@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "parts": [
+    {
+      "id": "s",
+      "kind": "supply",
+      "x": 120,
+      "y": 220,
+      "label": "",
+      "angle": 90,
+      "value": 6,
+      "rev": false,
+      "on": false,
+      "trip": false,
+      "over": 0,
+      "temp": 25,
+      "energy": 0,
+      "turns": 500,
+      "length": 0.25,
+      "core": false,
+      "linked": false,
+      "limit": 24,
+      "pos": 0.5,
+      "sample": 0,
+      "cells": 1,
+      "rated": 1.5,
+      "mode": "V",
+      "jack": "V",
+      "com": true,
+      "tips": [
+        "",
+        ""
+      ],
+      "free": [
+        {
+          "x": 30,
+          "y": 400
+        },
+        {
+          "x": 210,
+          "y": 400
+        }
+      ],
+      "range": 0,
+      "hold": "",
+      "min": null,
+      "max": null,
+      "record": false,
+      "pin": false
+    },
+    {
+      "id": "r6",
+      "kind": "lamp",
+      "x": 522,
+      "y": 330,
+      "label": "",
+      "angle": 0,
+      "value": 6,
+      "rev": false,
+      "on": false,
+      "trip": false,
+      "over": 0,
+      "temp": 25,
+      "energy": 0,
+      "turns": 500,
+      "length": 0.25,
+      "core": false,
+      "linked": false,
+      "limit": 24,
+      "pos": 0.5,
+      "sample": 0,
+      "cells": 1,
+      "rated": 1.5,
+      "mode": "V",
+      "jack": "V",
+      "com": true,
+      "tips": [
+        "",
+        ""
+      ],
+      "free": [
+        {
+          "x": 432,
+          "y": 510
+        },
+        {
+          "x": 612,
+          "y": 510
+        }
+      ],
+      "range": 0,
+      "hold": "",
+      "min": null,
+      "max": null,
+      "record": false,
+      "pin": false
+    },
+    {
+      "id": "r3",
+      "kind": "resistor",
+      "x": 522,
+      "y": 100,
+      "label": "",
+      "angle": 0,
+      "value": 3,
+      "rev": false,
+      "on": false,
+      "trip": false,
+      "over": 0,
+      "temp": 25,
+      "energy": 0,
+      "turns": 500,
+      "length": 0.25,
+      "core": false,
+      "linked": false,
+      "limit": 24,
+      "pos": 0.5,
+      "sample": 0,
+      "cells": 1,
+      "rated": 1.5,
+      "mode": "V",
+      "jack": "V",
+      "com": true,
+      "tips": [
+        "",
+        ""
+      ],
+      "free": [
+        {
+          "x": 432,
+          "y": 280
+        },
+        {
+          "x": 612,
+          "y": 280
+        }
+      ],
+      "range": 0,
+      "hold": "",
+      "min": null,
+      "max": null,
+      "record": false,
+      "pin": false
+    },
+    {
+      "id": "left",
+      "kind": "junction",
+      "x": 320,
+      "y": 100,
+      "label": "",
+      "angle": 0,
+      "value": 0,
+      "rev": false,
+      "on": false,
+      "trip": false,
+      "over": 0,
+      "temp": 25,
+      "energy": 0,
+      "turns": 500,
+      "length": 0.25,
+      "core": false,
+      "linked": false,
+      "limit": 24,
+      "pos": 0.5,
+      "sample": 0,
+      "cells": 1,
+      "rated": 1.5,
+      "mode": "V",
+      "jack": "V",
+      "com": true,
+      "tips": [
+        "",
+        ""
+      ],
+      "free": [
+        {
+          "x": 230,
+          "y": 280
+        },
+        {
+          "x": 410,
+          "y": 280
+        }
+      ],
+      "range": 0,
+      "hold": "",
+      "min": null,
+      "max": null,
+      "record": false,
+      "pin": false
+    },
+    {
+      "id": "right",
+      "kind": "junction",
+      "x": 737,
+      "y": 100,
+      "label": "",
+      "angle": 0,
+      "value": 0,
+      "rev": false,
+      "on": false,
+      "trip": false,
+      "over": 0,
+      "temp": 25,
+      "energy": 0,
+      "turns": 500,
+      "length": 0.25,
+      "core": false,
+      "linked": false,
+      "limit": 24,
+      "pos": 0.5,
+      "sample": 0,
+      "cells": 1,
+      "rated": 1.5,
+      "mode": "V",
+      "jack": "V",
+      "com": true,
+      "tips": [
+        "",
+        ""
+      ],
+      "free": [
+        {
+          "x": 647,
+          "y": 280
+        },
+        {
+          "x": 827,
+          "y": 280
+        }
+      ],
+      "range": 0,
+      "hold": "",
+      "min": null,
+      "max": null,
+      "record": false,
+      "pin": false
+    },
+    {
+      "id": "meter",
+      "kind": "ammeter",
+      "x": 846,
+      "y": 338,
+      "label": "",
+      "angle": 0,
+      "value": 0,
+      "rev": false,
+      "on": false,
+      "trip": false,
+      "over": 0,
+      "temp": 25,
+      "energy": 0,
+      "turns": 500,
+      "length": 0.25,
+      "core": false,
+      "linked": false,
+      "limit": 24,
+      "pos": 0.5,
+      "sample": 0,
+      "cells": 1,
+      "rated": 1.5,
+      "mode": "A",
+      "jack": "A",
+      "com": true,
+      "tips": [
+        "right.A",
+        "s.B"
+      ],
+      "free": [
+        {
+          "x": 800,
+          "y": 100
+        },
+        {
+          "x": 850,
+          "y": 100
+        }
+      ],
+      "range": 0,
+      "hold": "",
+      "min": null,
+      "max": null,
+      "record": false,
+      "pin": false
+    }
+  ],
+  "wires": [
+    {
+      "id": "w0",
+      "a": "s.A",
+      "b": "left.A",
+      "bends": [
+        {
+          "x": 120,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "id": "w1",
+      "a": "left.A",
+      "b": "r3.A",
+      "bends": []
+    },
+    {
+      "id": "w2",
+      "a": "r3.B",
+      "b": "right.A",
+      "bends": []
+    },
+    {
+      "id": "w3",
+      "a": "left.A",
+      "b": "r6.A",
+      "bends": [
+        {
+          "x": 320,
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "a": "r6.B",
+      "b": "right.A",
+      "bends": [
+        {
+          "x": 737,
+          "y": 330
+        }
+      ]
+    }
+  ],
+  "real": false,
+  "lesson": -1,
+  "notes": "",
+  "time": 0,
+  "seed": 69477
+}

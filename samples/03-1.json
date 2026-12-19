@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "parts": [
+    {
+      "id": "s",
+      "kind": "battery",
+      "x": 110,
+      "y": 235,
+      "label": "",
+      "angle": 90,
+      "value": 3,
+      "rev": false,
+      "on": false,
+      "trip": false,
+      "over": 0,
+      "temp": 25,
+      "energy": 0,
+      "turns": 500,
+      "length": 0.25,
+      "core": false,
+      "linked": false,
+      "limit": 24,
+      "pos": 0.5,
+      "sample": 0,
+      "cells": 2,
+      "rated": 1.5,
+      "mode": "V",
+      "jack": "V",
+      "com": true,
+      "tips": [
+        "",
+        ""
+      ],
+      "free": [
+        {
+          "x": 20,
+          "y": 415
+        },
+        {
+          "x": 200,
+          "y": 415
+        }
+      ],
+      "range": 0,
+      "hold": "",
+      "min": null,
+      "max": null,
+      "record": false,
+      "pin": false
+    },
+    {
+      "id": "load",
+      "kind": "lamp",
+      "x": 377,
+      "y": 104,
+      "label": "",
+      "angle": 0,
+      "value": 6,
+      "rev": false,
+      "on": false,
+      "trip": false,
+      "over": 0,
+      "temp": 25,
+      "energy": 0,
+      "turns": 500,
+      "length": 0.25,
+      "core": false,
+      "linked": false,
+      "limit": 24,
+      "pos": 0.5,
+      "sample": 0,
+      "cells": 1,
+      "rated": 1.5,
+      "mode": "V",
+      "jack": "V",
+      "com": true,
+      "tips": [
+        "",
+        ""
+      ],
+      "free": [
+        {
+          "x": 287,
+          "y": 284
+        },
+        {
+          "x": 467,
+          "y": 284
+        }
+      ],
+      "range": 0,
+      "hold": "",
+      "min": null,
+      "max": null,
+      "record": false,
+      "pin": false
+    },
+    {
+      "id": "gate",
+      "kind": "slider",
+      "x": 377,
+      "y": 366,
+      "label": "",
+      "angle": 0,
+      "value": 18,
+      "rev": false,
+      "on": true,
+      "trip": false,
+      "over": 0,
+      "temp": 25,
+      "energy": 0,
+      "turns": 500,
+      "length": 0.25,
+      "core": false,
+      "linked": false,
+      "limit": 24,
+      "pos": 0.5,
+      "sample": 0,
+      "cells": 1,
+      "rated": 1.5,
+      "mode": "V",
+      "jack": "V",
+      "com": true,
+      "tips": [
+        "",
+        ""
+      ],
+      "free": [
+        {
+          "x": 287,
+          "y": 546
+        },
+        {
+          "x": 467,
+          "y": 546
+        }
+      ],
+      "range": 0,
+      "hold": "",
+      "min": null,
+      "max": null,
+      "record": false,
+      "pin": false
+    },
+    {
+      "id": "m",
+      "kind": "dmm",
+      "x": 892,
+      "y": 192,
+      "label": "",
+      "angle": 0,
+      "value": 0,
+      "rev": false,
+      "on": false,
+      "trip": false,
+      "over": 0,
+      "temp": 25,
+      "energy": 0,
+      "turns": 500,
+      "length": 0.25,
+      "core": false,
+      "linked": false,
+      "limit": 24,
+      "pos": 0.5,
+      "sample": 0,
+      "cells": 1,
+      "rated": 1.5,
+      "mode": "V",
+      "jack": "V",
+      "com": true,
+      "tips": [
+        "",
+        ""
+      ],
+      "free": [
+        {
+          "x": 690,
+          "y": 226
+        },
+        {
+          "x": 746,
+          "y": 226
+        }
+      ],
+      "range": 0,
+      "hold": "",
+      "min": null,
+      "max": null,
+      "record": false,
+      "pin": false
+    }
+  ],
+  "wires": [
+    {
+      "id": "w0",
+      "a": "s.A",
+      "b": "load.A",
+      "bends": [
+        {
+          "x": 110,
+          "y": 104
+        }
+      ]
+    },
+    {
+      "id": "w1",
+      "a": "load.B",
+      "b": "gate.B",
+      "bends": [
+        {
+          "x": 634,
+          "y": 104
+        },
+        {
+          "x": 634,
+          "y": 366
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "a": "gate.A",
+      "b": "s.B",
+      "bends": [
+        {
+          "x": 110,
+          "y": 366
+        }
+      ]
+    }
+  ],
+  "real": false,
+  "lesson": 2,
+  "notes": "",
+  "time": 0,
+  "seed": 241
+}
